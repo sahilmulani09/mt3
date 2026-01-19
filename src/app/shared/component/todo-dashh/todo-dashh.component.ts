@@ -18,6 +18,15 @@ export class TodoDashhComponent implements OnInit {
 todoArr:Array<Itodo>=studentsdata
 
 
+
+
+
+
+DefinationRemove(id: string) {
+  this.todoArr = this.todoArr.filter(todoArr => todoArr.id !== id);
+}
+
+
 Definationnew(Add:Itodo){
   this.todoArr.push(Add)
 

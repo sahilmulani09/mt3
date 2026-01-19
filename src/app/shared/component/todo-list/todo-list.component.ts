@@ -14,8 +14,15 @@ export class TodoListComponent implements OnInit {
   }
 @Input()show!:Itodo[]
 @Output()EditedObj:EventEmitter<Itodo> = new EventEmitter<Itodo>();
-
+@Output()RemoveEmit:EventEmitter<string> = new EventEmitter<string>();
   
+
+OnRemove(id:string){
+this.RemoveEmit.emit(id)
+}
+
+
+
 
 OnEdit(id:Itodo){
   this.EditedObj.emit(id)
