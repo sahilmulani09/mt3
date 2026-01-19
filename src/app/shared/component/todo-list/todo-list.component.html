@@ -1,0 +1,12 @@
+<ul class="list-group">
+<li *ngFor="let A of show"
+class="list-group-item d-flex justify-content-between">
+
+<Strong>{{A.name}}</Strong>
+<div>
+    <button (click)="OnEdit(A)" mat-raised-button class="mr-2" color="primary" >Edit</button>
+     <button mat-raised-button color="warn">Remove</button> 
+</div>
+
+</li>
+</ul>

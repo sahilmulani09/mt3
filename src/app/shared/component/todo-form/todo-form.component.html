@@ -1,0 +1,14 @@
+<div class="container">
+
+    <form #Todoform="ngForm"  (ngSubmit)="OnSubmit()">
+<div class="form-group mb-3">
+            <label for="name"><strong>Todo name</strong></label>
+            <input type="text" class="form-control" name="name" ngModel #name="ngModel" required>
+            </div>
+
+            <button  *ngIf="!isInEditmode" mat-raised-button class=" btn btn-block mt-2" color="bg-primary">Add Movieee</button> 
+ <button  (click)="OnUpdate()" *ngIf="isInEditmode " mat-raised-button class=" btn btn-block mt-2" color="warn">Update Mob </button> 
+  
+            </form>
+        </div>
+            

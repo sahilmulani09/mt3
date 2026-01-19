@@ -1,0 +1,28 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+
+
+
+            <app-cricket-form 
+             (Emitadd)="DefinationAdd($event)"
+             [EditedObjj]="EDitedStore"
+               (Emiteupdated)="DefinationUpdate($event)"
+              
+           
+            >
+
+            </app-cricket-form>
+        </div>
+    </div>
+    <div class="row">
+
+        <app-cricket-list [cricketdata]="CriArr"
+
+        (EditedObj)="Definatonedit($event)"
+        (Emitremove)="DefinationRemove($event)"
+       
+        
+        ></app-cricket-list>
+    </div>
+</div>

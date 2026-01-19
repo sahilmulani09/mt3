@@ -1,0 +1,27 @@
+<div class="row">
+
+  <div class="col-md-4 mb-4" *ngFor="let D of Moviedata">
+
+    <mat-card class="example-card h-100">
+
+      <mat-card-title-group>
+        <mat-card-title>{{ D.name }}</mat-card-title>
+        <img mat-card-lg-image [src]="D.image">
+      </mat-card-title-group>
+
+      <mat-card-content>
+        {{ D.body }}
+      </mat-card-content>
+
+      <mat-card-actions class="d-flex justify-content-between">
+      
+  <button  mat-raised-button color="primary" (click)="Onedit(D)">Edit</button>
+     <button mat-raised-button color="warn"(click)="OnRemove(D.id)">Remove</button>  
+
+      </mat-card-actions>
+
+    </mat-card>
+
+  </div>
+
+</div>

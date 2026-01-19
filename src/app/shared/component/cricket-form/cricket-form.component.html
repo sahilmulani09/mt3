@@ -1,0 +1,22 @@
+<div class="container">
+
+    <form #CricketForm="ngForm"  (ngSubmit)="OnSubmit()">
+<div class="form-group mb-3">
+            <label for="name"><strong>Movie name</strong></label>
+            <input type="text" class="form-control" name="name" ngModel #name="ngModel" required>
+            <label for="role"><strong>Content</strong></label>
+            <input type="text" class="form-control" name="role" ngModel #name="ngModel" required>
+            <label for="imgUrl"><strong>Upload image Url</strong></label>
+            <input type="text" class="form-control" name="imgUrl" ngModel #name="ngModel" required>        
+   <label for="careerRuns"><strong>careerRuns</strong></label>
+            <input type="text" class="form-control" name="careerRuns" ngModel #name="ngModel" required>        
+
+
+
+        </div>
+
+ <button  *ngIf="!isInEditmode" mat-raised-button class=" btn btn-block mt-2" color="primary">Add Movieee</button> 
+   <button *ngIf="isInEditmode " mat-raised-button class=" btn btn-block mt-2" color="warn">Update Mob </button>  
+  
+</form>
+</div>

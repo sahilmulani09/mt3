@@ -1,0 +1,17 @@
+<div class="container">
+
+    <form #MovieForm="ngForm"  (ngSubmit)="OnSubmit()">
+<div class="form-group mb-3">
+            <label for="name"><strong>Movie name</strong></label>
+            <input type="text" class="form-control" name="name" ngModel #name="ngModel" required>
+            <label for="body"><strong>Content</strong></label>
+            <input type="text" class="form-control" name="body" ngModel #name="ngModel" required>
+            <label for="image"><strong>Upload image Url</strong></label>
+            <input type="text" class="form-control" name="image" ngModel #name="ngModel" required>        
+</div>
+
+ <button  *ngIf="!isInEditmode" mat-raised-button class=" btn btn-block mt-2" color="bg-primary">Add Movieee</button> 
+ <button  (click)="OnUpdate()" *ngIf="isInEditmode " mat-raised-button class=" btn btn-block mt-2" color="warn">Update Mob </button> 
+  
+</form>
+</div>
